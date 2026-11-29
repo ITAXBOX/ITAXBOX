@@ -1,0 +1,57 @@
+name: Update profile card
+
+on:
+  schedule:
+    - cron: "17 3 * * *"      # every day, 03:17 UTC
+  workflow_dispatch:           # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths-ignore:
+      - "dark_mode.svg"
+      - "light_mode.svg"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      # The lines-of-code cache names private repos, so it lives in the Actions cache,
+      # never in this public repo.
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: loc-cache-${{ github.run_id }}
+          restore-keys: loc-cache-
+
+      - name: Render cards
+        env:
+          # A personal access token makes private repos count too.
+          # Without it, the built-in token is used (public data only).
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_EMAIL: ${{ vars.PROFILE_EMAIL }}
+        run: python profile.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update profile card"
+            git push
+          fi

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" font-family="ConsolasFallback,Consolas,'DejaVu Sans Mono',Menlo,monospace" width="985px" height="550px" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.addColor {fill: #1a7f37;}
+.delColor {fill: #cf222e;}
+.cc {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="550px" fill="#f6f8fa" rx="15"/>
+<text x="10" y="40.6" fill="#24292f" font-size="10px">
+<tspan x="10" y="40.6">                            ::i;:,</tspan>
+<tspan x="10" y="52.8">                     :1ffLLCGGCCLffffLff1;</tspan>
+<tspan x="10" y="65.0">                   1LC00008888@8@8800CG@@GCf1</tspan>
+<tspan x="10" y="77.2">                 ;LCG08@@@@@@@@@@888800G0C00Cfi</tspan>
+<tspan x="10" y="89.4">                :fCG88@@8Cft1ii11tL08G0GGCLLLfti</tspan>
+<tspan x="10" y="101.6">                1LC0@@Cti;::,,,,,:;tG888GGGGGLLt:</tspan>
+<tspan x="10" y="113.8">                :tG88f1i;:,,,,,,,,ifCG088888080Gf</tspan>
+<tspan x="10" y="126.0">                  iCL1ii1LCLfti:,,,:1fCG00888880G1</tspan>
+<tspan x="10" y="138.2">                   tGf1fCCCLfffti:,,,:1tfCGG088@8G</tspan>
+<tspan x="10" y="150.4">                   CCC1;tLGGfLti;,,,,,,;ii1tttC@@0</tspan>
+<tspan x="10" y="162.6">                   LG;,,:1tti;:,,,,,,,,:,;1t:;1L@0</tspan>
+<tspan x="10" y="174.8">                   ti;:::;;:::::::,,:;;;:,fGt:;C@0</tspan>
+<tspan x="10" y="187.0">                   :CCG0L1i;:;::::;ii111i1ti1;L@8</tspan>
+<tspan x="10" y="199.2">                    LGCff11i:;;i1tttttffftii1C@8</tspan>
+<tspan x="10" y="211.4">                   ;GCCLLLGCLfLLLLfLLLLLCCf1L8@;</tspan>
+<tspan x="10" y="223.6">                   1GCCLLffLGCGGGGGGG00GCf1iC@L</tspan>
+<tspan x="10" y="235.8">                    GC0CLLGG0800000000GCLtiif0</tspan>
+<tspan x="10" y="248.0">                    L00GGGGGG8888880GCCCLti;1</tspan>
+<tspan x="10" y="260.2">                     G888888@@88CLf1tLCLft1;1</tspan>
+<tspan x="10" y="272.4">                      L00@@@@01:,,,,,:fftt1i:1L</tspan>
+<tspan x="10" y="284.6">                         ;GGt,,,,,,,,,:i;i;;,10L</tspan>
+<tspan x="10" y="296.8">                      :tL0C1i:,,,,,,,,,:ii;::G00Cti:</tspan>
+<tspan x="10" y="309.0">                    1fL0@0tft1i;:,::,,,,::,:1008GGit1ii;:,</tspan>
+<tspan x="10" y="321.2">             itfffffLG8@80GCLt11i;::;i1tti::LG00GLLCt1:i1ti:i</tspan>
+<tspan x="10" y="333.4">         ;1ftttfLLCG08@00GGG0Cftt11;tit;i;1;1G0GGfLCi:tLtL1;G</tspan>
+<tspan x="10" y="345.6">       LGfLLfffLLCCC0@8G0G0GG08GLfC0ttii,;1tCGGGLC0L1CCtt</tspan>
+<tspan x="10" y="357.8">      tC0GGGCLLCGGCG8@G0GG0G00@08GG@0C000880CLCLfG00@GLiG</tspan>
+<tspan x="10" y="370.0">     fCCG08008GGGG008000GGG008800GG88888800GCCLfL8L@8GLC0</tspan>
+<tspan x="10" y="382.2">    LCCCLC0@08GG880G@G00GGG0080G0C;G888880GGCCLLC8L8GGfG0</tspan>
+<tspan x="10" y="394.4">   iG0000GC8@80800G88G8GG00080GGGt;;08800GCCLLft1tfff1CGG</tspan>
+<tspan x="10" y="406.6">  1C0GG00088@8000GG@GG00G00080G0C;;;180GGCLLfLGGCLfftfGCG</tspan>
+<tspan x="10" y="418.8">  t8880GGGG8@80GGG08GG0000080GGGt;;;i8000CCGLffti;;1ftGGC</tspan>
+<tspan x="10" y="431.0"> ;G008000000@8GG0G@0G00000800GGLiii;88888G8@@88GLfC0</tspan>
+<tspan x="10" y="443.2"> CCG0000GCGG0@@080@000008000G0G1ii;;1G8@@880CCCG0C1i</tspan>
+<tspan x="10" y="455.4">               ;itLG0088080000f11i;itCCGCG0080Cf1fG8</tspan>
+<tspan x="10" y="467.6">                      L080000C11;;;t80008GGGCCCCG800</tspan>
+<tspan x="10" y="479.8">                        L000Gt1i;:::L88888000000Gftt</tspan>
+<tspan x="10" y="492.0">                         000f1i;:::,,C88888088@@@@@8</tspan>
+<tspan x="10" y="504.2">                         00C1iiiiiiiiiG88888@@@@@@@8</tspan>
+<tspan x="10" y="516.4">                         0GftttttttttttC8888@@@@80GG</tspan>
+</text>
+<text x="395" y="30" fill="#24292f">
+<tspan x="395" y="30">ali@itawi <tspan class="cc">————————————————————————————————————————————————-—</tspan></tspan>
+<tspan x="395" y="50"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Linux, Windows</tspan></tspan>
+<tspan x="395" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">3 years, 5 months, 28 days</tspan></tspan>
+<tspan x="395" y="90"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............................................. </tspan><tspan class="value">Murex</tspan></tspan>
+<tspan x="395" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Software Engineer · Backend &amp; Systems</tspan></tspan>
+<tspan x="395" y="130"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">IntelliJ IDEA, VS Code, Vim</tspan></tspan>
+<tspan x="395" y="150"><tspan class="cc">.</tspan></tspan>
+<tspan x="395" y="170"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Java, C, C++, Python, TypeScript</tspan></tspan>
+<tspan x="395" y="190"><tspan class="cc">. </tspan><tspan class="key">Languages.Computer</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">SQL, Bash, HTML, CSS, YAML</tspan></tspan>
+<tspan x="395" y="210"><tspan class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Arabic, English, French</tspan></tspan>
+<tspan x="395" y="230"><tspan class="cc">.</tspan></tspan>
+<tspan x="395" y="250"><tspan class="cc">. </tspan><tspan class="key">Education</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">B.Sc. Computer Science, B.Sc. Math</tspan></tspan>
+<tspan x="395" y="270"><tspan class="cc">. </tspan><tspan class="key">Training</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">42 Beirut (Cybersecurity track)</tspan></tspan>
+<tspan x="395" y="290"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Security</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Reverse Engineering, Malware Analysis</tspan></tspan>
+<tspan x="395" y="310"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Mind</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Mathematics, Algorithms (800+)</tspan></tspan>
+<tspan x="395" y="330"></tspan>
+<tspan x="395" y="350">- Contact <tspan class="cc">————————————————————————————————————————————————-—</tspan></tspan>
+<tspan x="395" y="370"><tspan class="cc">. </tspan><tspan class="key">Email.Personal</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">aliitawi7@gmail.com</tspan></tspan>
+<tspan x="395" y="390"><tspan class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">aliitawi.me</tspan></tspan>
+<tspan x="395" y="410"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">ali-itawi</tspan></tspan>
+<tspan x="395" y="430"><tspan class="cc">. </tspan><tspan class="key">LeetCode</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">AliItawi</tspan></tspan>
+<tspan x="395" y="450"></tspan>
+<tspan x="395" y="470">- GitHub Stats <tspan class="cc">———————————————————————————————————————————-—</tspan></tspan>
+<tspan x="395" y="490"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">80</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">85</tspan>} | <tspan class="cc"></tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">8</tspan></tspan>
+<tspan x="395" y="510"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">2,371</tspan> | <tspan class="cc"></tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">35</tspan></tspan>
+<tspan x="395" y="530"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">336,037</tspan> ( <tspan class="addColor">442,106++</tspan>, <tspan class="delColor">106,069--</tspan> )</tspan>
+</text>
+</svg>
