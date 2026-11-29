@@ -29,7 +29,7 @@ jobs:
 
       # The lines-of-code cache names private repos, so it lives in the Actions cache,
       # never in this public repo.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: cache
           key: loc-cache-${{ github.run_id }}
