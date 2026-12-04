@@ -55,7 +55,7 @@ text, tspan {white-space: pre;}
 <text x="395" y="30" fill="#c9d1d9">
 <tspan x="395" y="30">ali@itawi <tspan class="cc">————————————————————————————————————————————————-—</tspan></tspan>
 <tspan x="395" y="50"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Linux, Windows</tspan></tspan>
-<tspan x="395" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">3 years, 6 months, 2 days</tspan></tspan>
+<tspan x="395" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">3 years, 6 months, 3 days</tspan></tspan>
 <tspan x="395" y="90"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............................................. </tspan><tspan class="value">Murex</tspan></tspan>
 <tspan x="395" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Software Engineer · Backend &amp; Systems</tspan></tspan>
 <tspan x="395" y="130"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">IntelliJ IDEA, VS Code, Vim</tspan></tspan>
@@ -77,7 +77,7 @@ text, tspan {white-space: pre;}
 <tspan x="395" y="450"></tspan>
 <tspan x="395" y="470">- GitHub Stats <tspan class="cc">———————————————————————————————————————————-—</tspan></tspan>
 <tspan x="395" y="490"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">80</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">85</tspan>} | <tspan class="cc"></tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">8</tspan></tspan>
-<tspan x="395" y="510"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">2,337</tspan> | <tspan class="cc"></tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">35</tspan></tspan>
-<tspan x="395" y="530"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">335,234</tspan> ( <tspan class="addColor">440,477++</tspan>, <tspan class="delColor">105,243--</tspan> )</tspan>
+<tspan x="395" y="510"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">2,338</tspan> | <tspan class="cc"></tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">35</tspan></tspan>
+<tspan x="395" y="530"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">335,371</tspan> ( <tspan class="addColor">440,658++</tspan>, <tspan class="delColor">105,287--</tspan> )</tspan>
 </text>
 </svg>
