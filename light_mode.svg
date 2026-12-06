@@ -55,7 +55,7 @@ text, tspan {white-space: pre;}
 <text x="395" y="30" fill="#24292f">
 <tspan x="395" y="30">ali@itawi <tspan class="cc">————————————————————————————————————————————————-—</tspan></tspan>
 <tspan x="395" y="50"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Linux, Windows</tspan></tspan>
-<tspan x="395" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">3 years, 6 months, 4 days</tspan></tspan>
+<tspan x="395" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">3 years, 6 months, 5 days</tspan></tspan>
 <tspan x="395" y="90"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............................................. </tspan><tspan class="value">Murex</tspan></tspan>
 <tspan x="395" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Software Engineer · Backend &amp; Systems</tspan></tspan>
 <tspan x="395" y="130"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">IntelliJ IDEA, VS Code, Vim</tspan></tspan>
